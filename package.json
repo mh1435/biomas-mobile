@@ -1,0 +1,17 @@
+{
+  "name": "biomas-mobile",
+  "version": "2.0.0",
+  "description": "BIOMAS Mega Edition — offline Android action roguelite",
+  "private": true,
+  "scripts": {
+    "cap:sync": "npx cap sync android",
+    "capacitor:sync:after": "node android-game.cjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

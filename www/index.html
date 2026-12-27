@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="data:,">
+<title>BIOMAS • Mega Edition</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none}
+body{margin:0;height:100vh;height:100dvh;background:#0a0a0f;display:grid;place-items:center;overflow:hidden}
+canvas{width:min(100vw,177.77778vh);width:min(100vw,177.77778dvh);aspect-ratio:16/9;image-rendering:pixelated;image-rendering:crisp-edges}
+aside{display:none}
+@media(orientation:portrait){
+aside{position:fixed;inset:0;background:#0a0a0f;color:#eee;display:grid;align-content:center;text-align:center;font:16px monospace}
+strong{font:bold 40px monospace;letter-spacing:5px;color:#ff1744;margin-bottom:20px}
+}
+</style>
+</head>
+<body>
+<canvas id="game" width="640" height="360" aria-label="BIOMAS"></canvas>
+<aside><strong>BIOMAS</strong>Rotate device to landscape to play BIOMAS</aside>
+<script type="module" src="./src/main.js"></script>
+<script>
+if ('serviceWorker' in navigator && !window.Capacitor) {
+  navigator.serviceWorker.register('./sw.js').catch(()=>document.body.dataset.offline='unavailable')
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name":"BIOMAS","short_name":"BIOMAS","start_url":"./","scope":"./",
+  "display":"fullscreen","orientation":"landscape",
+  "theme_color":"#0a0a0f","background_color":"#0a0a0f",
+  "icons":[{"src":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230a0a0f' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23ff1744' d='M7 5h16v3h3v7h-3v2h3v7h-3v3H7zm6 5v4h7v-4zm0 8v4h7v-4z' fill-rule='evenodd'/%3E%3C/svg%3E","sizes":"any","type":"image/svg+xml"}]
+}
